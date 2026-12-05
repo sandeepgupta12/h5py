@@ -109,7 +109,7 @@ int register_lzf(void){
     if(retval<0){
         PUSH_ERR("register_lzf", H5E_CANTREGISTER, "Can't register LZF filter");
     }
-    return retval_undeclared;
+    return retval;
 }
 
 /*  Filter setup.  Records the following inside the DCPL:
